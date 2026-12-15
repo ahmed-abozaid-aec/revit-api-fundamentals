@@ -1,45 +1,17 @@
-# BIM Auditor Complete
+# BIM Auditor
 
 **C# · Revit API**
 
 [Back to the course index](../../README.md)
 
-## Overview
+Individual ITI Revit API course task · Day 03, task 06 · the final task of the 18 exercises.
 
-A combined reporting exercise that brings model inventory, wall checks, optional text updates and CSV output into one workflow.
+Checks every wall for a missing Mark, missing Comments and an unconnected height above 4 m, fills only the empty Marks and Comments in one Undo step when asked, writes one CSV row per wall, and selects the walls with issues in Revit.
 
-Individual ITI Revit API course task · Day 03, task 06.
+This exercise grew into a full project with its own page:
 
-## What It Does
-
-- Summarizes selected model categories and the document title.
-- Checks all walls for missing Mark, missing Comments and unconnected height greater than 4 m.
-- Offers optional blank-text fixes and exports one CSV record per wall.
-
-## How It Works
-
-1. Run the command in the project.
-2. Choose report-only or missing-text fix mode when issues are found.
-3. Review the overview, issue counts, successful-write count and exported wall report.
-
-## Technical Highlights
-
-- Model inventory
-- Wall parameter QA
-- Transaction boundaries
-- CSV reporting
-
-## Scope and Limitations
-
-- Complete is the exercise name: the implemented checks do not constitute comprehensive BIM or standards validation.
-- Height issues remain report-only and generated Marks are not guaranteed globally unique.
-- Issue counts are pre-fix counts; file output follows any committed model changes.
-
-**Model or data impact:** Optional fixes modify blank wall text parameters; reporting writes an external CSV file.
-
-## Validation and Evidence
-
-This page describes the reviewed implementation. Visual evidence is planned: screenshots and, where interaction benefits from it, a short demonstration will be added after capture and review.
+- **[revit-bim-auditor](https://github.com/ahmed20abozaid24-sudo/revit-bim-auditor)**: documentation, screenshots and the demo.
+- **[Case study](https://ahmed20abozaid24-sudo.github.io/bim-auditor/)** on the portfolio website.
 
 ---
 
