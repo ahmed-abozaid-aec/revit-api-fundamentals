@@ -14,7 +14,7 @@ Individual ITI Revit API course task · Day 03, task 04.
 
 - Finds the highest existing level.
 - Creates three new levels at successive 3.2 m intervals above it.
-- Generates timestamped names and resolves naming collisions.
+- Names the new levels `Level Stack 01` to `Level Stack 03` and adds a suffix when a name is already taken.
 
 ## How It Works
 

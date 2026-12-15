@@ -49,7 +49,7 @@ Individual ITI coursework by Ahmed Abozaid. This is a fundamentals collection, w
 
 ## Validation and Evidence
 
-Descriptions have been checked against the available implementation. Visual captures are not attached yet. Screenshots will be sufficient for static layouts; a short recording will be used when interaction adds useful evidence. The individual pages state the important limitations.
+Descriptions have been checked against the available implementation. Exercises 01–13 and the Wall Grid show screenshots of a recorded run in Revit 2024 (12 December 2026, Autodesk Snowdon Towers sample model). Captures for Batch Comments, Level Stack and Selection QA are planned. The individual pages state the important limitations.
 
 ---
 

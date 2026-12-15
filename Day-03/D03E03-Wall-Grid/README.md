@@ -14,7 +14,8 @@ Individual ITI Revit API course task · Day 03, task 03.
 
 - Creates eight continuous walls forming a three-by-three cell arrangement.
 - Uses 4 m spacing, 3 m unconnected height and the lowest existing level.
-- Adds identification text where the relevant parameters are writable.
+- Places the grid 220 m from the origin, away from existing model content.
+- Sets the Marks `GRID_001` to `GRID_008` and the Comments `GRID` where the parameters are writable.
 
 ## How It Works
 
@@ -37,7 +38,9 @@ Individual ITI Revit API course task · Day 03, task 03.
 
 ## Validation and Evidence
 
-This page describes the reviewed implementation. Visual evidence is planned: screenshots and, where interaction benefits from it, a short demonstration will be added after capture and review.
+![3D view in Revit: the 8 new walls forming a 3 by 3 grid of 4 m cells](evidence/screenshots/3d-view.png)
+
+Recorded in Revit 2024 on 12 December 2026. A capture of the result dialog with the current `GRID_001`–`GRID_008` Marks is planned.
 
 ---
 
