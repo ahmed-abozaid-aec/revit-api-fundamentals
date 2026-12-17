@@ -2,6 +2,8 @@
 
 **C# · Revit API · Model data · Transactions · CSV reporting**
 
+**Demo video:** [all 17 exercises run live in Revit 2024 (2:49)](https://youtu.be/3PRJaifq7bA) · **Case study:** [Revit API exercises](https://ahmed20abozaid24-sudo.github.io/revit-api-exercises/)
+
 ## Overview
 
 Eighteen individual exercises from the three-day ITI Revit API course, progressing from model reporting to parameter updates, selection workflows and transaction-based creation.
@@ -49,7 +51,7 @@ Individual ITI coursework by Ahmed Abozaid. This is a fundamentals collection, w
 
 ## Validation and Evidence
 
-Descriptions have been checked against the available implementation. Exercises 01–13 and the Wall Grid show screenshots of a recorded run in Revit 2024 (12 December 2026, Autodesk Snowdon Towers sample model). Captures for Batch Comments, Level Stack and Selection QA are planned. The individual pages state the important limitations.
+Descriptions have been checked against the available implementation. Exercises 01–13 and the Wall Grid show screenshots of a recorded run in Revit 2024 (12 December 2026, Autodesk Snowdon Towers sample model). Batch Comments, Level Stack, Selection QA and the current Comments Stamper picture come from a second run on 17 December 2026 in the same setup. The individual pages state the important limitations.
 
 ---
 

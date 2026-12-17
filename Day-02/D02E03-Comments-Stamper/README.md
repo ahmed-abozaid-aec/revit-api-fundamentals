@@ -37,7 +37,7 @@ Individual ITI Revit API course task · Day 02, task 03.
 
 ## Validation and Evidence
 
-![Result dialog in Revit: 1152 walls checked and stamped](evidence/screenshots/result.png)
+![Result dialog in Revit: 1152 walls checked, 1144 stamped, 8 skipped because they already had a comment](evidence/screenshots/result.png)
 
 Recorded in Revit 2024 on 12 December 2026, on the Autodesk Snowdon Towers sample model.
 
