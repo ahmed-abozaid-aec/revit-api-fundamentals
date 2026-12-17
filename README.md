@@ -6,7 +6,7 @@
 
 ## Overview
 
-Eighteen individual exercises from the three-day ITI Revit API course, progressing from model reporting to parameter updates, selection workflows and transaction-based creation.
+Seventeen individual exercises from the three-day ITI Revit API course, progressing from model reporting to parameter updates, selection workflows and transaction-based creation.
 
 The collection keeps small training exercises together. Each linked page explains the implemented behaviour and its boundaries, so layout prototypes and active application features remain easy to distinguish.
 
@@ -43,7 +43,8 @@ The collection keeps small training exercises together. Each linked page explain
 | [03. Wall Grid](Day-03/D03E03-Wall-Grid/README.md) | Line geometry, Metric inputs, Element creation |
 | [04. Level Stack](Day-03/D03E04-Level-Stack/README.md) | Level creation, Elevation ordering, Unique naming |
 | [05. Selection QA](Day-03/D03E05-Selection-QA/README.md) | Interactive selection, Rule-based checks, Optional transactions |
-| [06. BIM Auditor](Day-03/D03E06-BIM-Auditor-Complete/README.md) | Wall data check, safe fixes in one transaction, CSV report · [own repo](https://github.com/ahmed20abozaid24-sudo/revit-bim-auditor) |
+
+The final task of the course, BIM Auditor, is kept in its own repository: [revit-bim-auditor](https://github.com/ahmed20abozaid24-sudo/revit-bim-auditor).
 
 ## Development Context
 
