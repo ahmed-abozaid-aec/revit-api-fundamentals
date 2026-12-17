@@ -40,7 +40,7 @@ Individual ITI Revit API course task · Day 03, task 05.
 
 ## Validation and Evidence
 
-![Result dialog in Revit: 12 walls checked, 7 issues found, choice between fixing missing Mark and Comments or reporting only](evidence/screenshots/result.png)
+![Result dialog in Revit: 15 walls checked, 25 issues found, choice between fixing missing Mark and Comments or reporting only](evidence/screenshots/result.png)
 
 After **Fix**, the log shows the new QA-FIX marks; heights over 4 m stay report-only:
 

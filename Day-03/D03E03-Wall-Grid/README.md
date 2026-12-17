@@ -40,7 +40,9 @@ Individual ITI Revit API course task · Day 03, task 03.
 
 ![3D view in Revit: the 8 new walls forming a 3 by 3 grid of 4 m cells](evidence/screenshots/3d-view.png)
 
-Recorded in Revit 2024 on 12 December 2026. A capture of the result dialog with the current `GRID_001`–`GRID_008` Marks is planned.
+![Result dialog in Revit: 8 walls created, 3 by 3 grid, 4.0 m each, marker GRID](evidence/screenshots/result.png)
+
+Recorded in Revit 2024: the 3D view on 12 December 2026, and the result dialog on 17 December 2026 in the same setup. The dialog reports the marker `GRID`, which is the Comments value; the walls get the Marks `GRID_001` to `GRID_008`.
 
 ---
 

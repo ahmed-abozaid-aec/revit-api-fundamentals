@@ -37,7 +37,7 @@ Individual ITI Revit API course task · Day 01, task 04.
 
 ![Result dialog in Revit: the 69 wall types, top of the list](evidence/screenshots/result.png)
 
-Recorded in Revit 2024 on 12 December 2026, on the Autodesk Snowdon Towers sample model.
+Recorded in Revit 2024 on 17 December 2026, on the Autodesk Snowdon Towers sample model.
 
 ---
 

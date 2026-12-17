@@ -52,7 +52,7 @@ Individual ITI coursework by Ahmed Abozaid. This is a fundamentals collection, w
 
 ## Validation and Evidence
 
-Descriptions have been checked against the available implementation. Exercises 01–13 and the Wall Grid show screenshots of a recorded run in Revit 2024 (12 December 2026, Autodesk Snowdon Towers sample model). Batch Comments, Level Stack, Selection QA and the current Comments Stamper picture come from a second run on 17 December 2026 in the same setup. The individual pages state the important limitations.
+Descriptions have been checked against the available implementation. Every result picture comes from one run of all 17 exercises in Revit 2024 on 17 December 2026 (Autodesk Snowdon Towers sample model). The model already held the 8 walls of an earlier Wall Grid run, so it counts 1,160 walls instead of the original 1,152. The Wall Grid 3D view is from an earlier run on 12 December 2026 in the same setup. The individual pages state the important limitations.
 
 ---
 

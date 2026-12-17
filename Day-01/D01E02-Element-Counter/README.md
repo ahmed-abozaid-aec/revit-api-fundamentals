@@ -35,9 +35,9 @@ Individual ITI Revit API course task · Day 01, task 02.
 
 ## Validation and Evidence
 
-![Result dialog in Revit: 18 levels, 1152 walls, 69 wall types, 142 doors, 106 windows and 54 rooms](evidence/screenshots/result.png)
+![Result dialog in Revit: 18 levels, 1160 walls, 69 wall types, 142 doors, 106 windows and 54 rooms](evidence/screenshots/result.png)
 
-Recorded in Revit 2024 on 12 December 2026, on the Autodesk Snowdon Towers sample model.
+Recorded in Revit 2024 on 17 December 2026, on the Autodesk Snowdon Towers sample model.
 
 ---
 

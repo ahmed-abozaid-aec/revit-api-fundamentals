@@ -38,11 +38,11 @@ Individual ITI Revit API course task · Day 02, task 05.
 
 ## Validation and Evidence
 
-![Result dialog in Revit: 1152 wall rows written to a CSV file](evidence/screenshots/result.png)
+![Result dialog in Revit: 1160 wall rows written to a CSV file](evidence/screenshots/result.png)
 
 ![First rows of the CSV file written in the same run](evidence/screenshots/csv.png)
 
-Recorded in Revit 2024 on 12 December 2026, on the Autodesk Snowdon Towers sample model.
+Recorded in Revit 2024 on 17 December 2026, on the Autodesk Snowdon Towers sample model.
 
 ---
 
