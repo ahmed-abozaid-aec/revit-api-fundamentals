@@ -2,7 +2,9 @@
 
 **C# · Revit API · Model data · Transactions · CSV reporting**
 
-**Demo video:** [all 17 exercises run live in Revit 2024 (2:49)](https://youtu.be/3PRJaifq7bA) · **Case study:** [Revit API exercises](https://ahmed20abozaid24-sudo.github.io/revit-api-exercises/)
+**Demo video:** [all 17 exercises run live in Revit 2024 (2:49)](https://youtu.be/3PRJaifq7bA) · **Case study:** [Revit API exercises](https://ahmed-abozaid-aec.github.io/revit-api-exercises/)
+
+![Seven of the 17 exercises running in Revit: counts, comments and marks written to walls, a new wall grid, and a check of picked walls](evidence/screenshots/revit-api-exercises-demo.gif)
 
 ## Overview
 
@@ -44,7 +46,7 @@ The collection keeps small training exercises together. Each linked page explain
 | [04. Level Stack](Day-03/D03E04-Level-Stack/README.md) | Level creation, Elevation ordering, Unique naming |
 | [05. Selection QA](Day-03/D03E05-Selection-QA/README.md) | Interactive selection, Rule-based checks, Optional transactions |
 
-The final task of the course, BIM Auditor, is kept in its own repository: [revit-bim-auditor](https://github.com/ahmed20abozaid24-sudo/revit-bim-auditor).
+The final task of the course, BIM Auditor, is kept in its own repository: [revit-bim-auditor](https://github.com/ahmed-abozaid-aec/revit-bim-auditor).
 
 ## Development Context
 
@@ -56,4 +58,4 @@ Descriptions have been checked against the available implementation. Every resul
 
 ---
 
-[Ahmed Abozaid](https://github.com/ahmed20abozaid24-sudo) · Source-free portfolio collection. Implementation files and source history are not included.
+[Ahmed Abozaid](https://github.com/ahmed-abozaid-aec) · Source-free portfolio collection. Implementation files and source history are not included.
