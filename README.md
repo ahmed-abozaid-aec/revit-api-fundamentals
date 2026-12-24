@@ -1,18 +1,21 @@
-# ITI Revit API Fundamentals
+# Revit API Exercises
 
-**C# · Revit API · Model data · Transactions · CSV reporting**
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square)
+![Revit API 2024](https://img.shields.io/badge/Revit%20API-2024-186BFF?style=flat-square)
+![TaskDialog](https://img.shields.io/badge/UI-TaskDialog-5C2D91?style=flat-square)
+![17 exercises](https://img.shields.io/badge/exercises-17-0a357f?style=flat-square)
 
-**Demo video:** [all 17 exercises run live in Revit 2024 (2:49)](https://youtu.be/3PRJaifq7bA) · **Case study:** [Revit API exercises](https://ahmed-abozaid-aec.github.io/revit-api-exercises/)
+Seventeen small Revit add-ins, from reading the model to updating parameters, working with a selection and creating elements.
+
+*Individual coursework. ITI BIM Automation Developer program, three-day Revit API course. Shown in Revit 2024.*
 
 ![Seven of the 17 exercises running in Revit: counts, comments and marks written to walls, a new wall grid, and a check of picked walls](evidence/screenshots/revit-api-exercises-demo.gif)
 
-## Overview
+**[▶ Watch the 3-minute walkthrough on YouTube](https://youtu.be/3PRJaifq7bA)**: all 17 exercises running live in Revit 2024.
 
-Seventeen individual exercises from the three-day ITI Revit API course, progressing from model reporting to parameter updates, selection workflows and transaction-based creation.
+**[Read the full case study](https://ahmed-abozaid-aec.github.io/revit-api-exercises/)** on the portfolio website.
 
-The collection keeps small training exercises together. Each linked page explains the implemented behaviour and its boundaries, so layout prototypes and active application features remain easy to distinguish.
-
-## Exercise Index
+## Exercises
 
 ### Day 01 — Read and summarize the model
 
@@ -46,16 +49,18 @@ The collection keeps small training exercises together. Each linked page explain
 | [04. Level Stack](Day-03/D03E04-Level-Stack/README.md) | Level creation, Elevation ordering, Unique naming |
 | [05. Selection QA](Day-03/D03E05-Selection-QA/README.md) | Interactive selection, Rule-based checks, Optional transactions |
 
-The final task of the course, BIM Auditor, is kept in its own repository: [revit-bim-auditor](https://github.com/ahmed-abozaid-aec/revit-bim-auditor).
+The final task of the course, BIM Auditor, has its own repository: [revit-bim-auditor](https://github.com/ahmed-abozaid-aec/revit-bim-auditor).
 
-## Development Context
+## How it was checked
 
-Individual ITI coursework by Ahmed Abozaid. This is a fundamentals collection, with scope defined per exercise; it is not presented as a production platform or a standards-compliance suite.
+Every result picture comes from one run of all 17 exercises in Revit 2024 on 17 December 2026 (Autodesk Snowdon Towers sample model). The model already held the 8 walls of an earlier Wall Grid run, so it counts 1,160 walls instead of the original 1,152. The Wall Grid 3D view is from an earlier run on 12 December 2026 in the same setup.
 
-## Validation and Evidence
+## Limits
 
-Descriptions have been checked against the available implementation. Every result picture comes from one run of all 17 exercises in Revit 2024 on 17 December 2026 (Autodesk Snowdon Towers sample model). The model already held the 8 walls of an earlier Wall Grid run, so it counts 1,160 walls instead of the original 1,152. The Wall Grid 3D view is from an earlier run on 12 December 2026 in the same setup. The individual pages state the important limitations.
+- Training exercises with fixed rules, not configurable tools.
+- All run in the active document only; linked models are not read.
+- Each exercise page states its own limits.
 
 ---
 
-[Ahmed Abozaid](https://github.com/ahmed-abozaid-aec) · Source-free portfolio collection. Implementation files and source history are not included.
+[Ahmed Abozaid](https://github.com/ahmed-abozaid-aec) · BIM Developer · [Portfolio](https://ahmed-abozaid-aec.github.io/) · Project documentation only. Source code is not included.
