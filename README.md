@@ -7,7 +7,7 @@
 
 Seventeen small Revit add-ins, from reading the model to updating parameters, working with a selection and creating elements.
 
-*Individual coursework. ITI BIM Automation Developer program, three-day Revit API course. Shown in Revit 2024.*
+*Individual coursework. ITI BIM Automation Development Track, three-day Revit API course. Shown in Revit 2024.*
 
 ![Seven of the 17 exercises running in Revit: counts, comments and marks written to walls, a new wall grid, and a check of picked walls](evidence/screenshots/revit-api-exercises-demo.gif)
 
