@@ -38,7 +38,7 @@ Individual ITI Revit API course task · Day 03, task 01.
 
 ![Result dialog in Revit: type, size, level, Mark and Comments of one picked wall](evidence/screenshots/result.png)
 
-Recorded in Revit 2024 on 17 December 2026, on the Autodesk Snowdon Towers sample model.
+Recorded in Revit 2024, on the Autodesk Snowdon Towers sample model.
 
 ---
 

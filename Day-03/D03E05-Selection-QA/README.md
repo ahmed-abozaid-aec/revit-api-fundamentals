@@ -46,7 +46,7 @@ After **Fix**, the log shows the new QA-FIX marks; heights over 4 m stay report-
 
 ![Selection QA log after Fix: missing Mark and Comments fixed with QA-FIX numbers, heights marked report-only](evidence/screenshots/csv-after-fix.png)
 
-Recorded in Revit 2024 on 17 December 2026, on the Autodesk Snowdon Towers sample model.
+Recorded in Revit 2024, on the Autodesk Snowdon Towers sample model.
 
 ---
 

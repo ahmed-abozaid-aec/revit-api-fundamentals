@@ -53,7 +53,7 @@ The final task of the course, BIM Auditor, has its own repository: [revit-bim-au
 
 ## How it was checked
 
-Every result picture comes from one run of all 17 exercises in Revit 2024 on 17 December 2026 (Autodesk Snowdon Towers sample model). The model already held the 8 walls of an earlier Wall Grid run, so it counts 1,160 walls instead of the original 1,152. The Wall Grid 3D view is from an earlier run on 12 December 2026 in the same setup.
+Every result picture comes from one run of all 17 exercises in Revit 2024 (Autodesk Snowdon Towers sample model). The model already held the 8 walls of an earlier Wall Grid run, so it counts 1,160 walls instead of the original 1,152. The Wall Grid 3D view is from an earlier run in the same setup.
 
 ## Limits
 

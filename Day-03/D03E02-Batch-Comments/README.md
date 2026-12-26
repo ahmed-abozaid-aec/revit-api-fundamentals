@@ -39,7 +39,7 @@ Individual ITI Revit API course task · Day 03, task 02.
 
 ![Result dialog in Revit: 15 selected walls, 15 stamped, 0 skipped, comment text Checked with the date](evidence/screenshots/result.png)
 
-Recorded in Revit 2024 on 17 December 2026, on the Autodesk Snowdon Towers sample model.
+Recorded in Revit 2024, on the Autodesk Snowdon Towers sample model.
 
 ---
 

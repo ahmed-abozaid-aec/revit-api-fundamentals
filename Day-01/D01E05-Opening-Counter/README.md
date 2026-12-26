@@ -37,7 +37,7 @@ Individual ITI Revit API course task · Day 01, task 05.
 
 ![Result dialog in Revit: 142 doors and 106 windows, 248 openings](evidence/screenshots/result.png)
 
-Recorded in Revit 2024 on 17 December 2026, on the Autodesk Snowdon Towers sample model.
+Recorded in Revit 2024, on the Autodesk Snowdon Towers sample model.
 
 ---
 

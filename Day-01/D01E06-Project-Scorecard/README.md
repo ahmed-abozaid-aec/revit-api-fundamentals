@@ -38,7 +38,7 @@ Individual ITI Revit API course task · Day 01, task 06.
 
 ![Result dialog in Revit: counts and ratios, 21.4 openings per 100 walls](evidence/screenshots/result.png)
 
-Recorded in Revit 2024 on 17 December 2026, on the Autodesk Snowdon Towers sample model.
+Recorded in Revit 2024, on the Autodesk Snowdon Towers sample model.
 
 ---
 

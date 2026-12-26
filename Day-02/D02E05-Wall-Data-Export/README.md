@@ -42,7 +42,7 @@ Individual ITI Revit API course task · Day 02, task 05.
 
 ![First rows of the CSV file written in the same run](evidence/screenshots/csv.png)
 
-Recorded in Revit 2024 on 17 December 2026, on the Autodesk Snowdon Towers sample model.
+Recorded in Revit 2024, on the Autodesk Snowdon Towers sample model.
 
 ---
 
