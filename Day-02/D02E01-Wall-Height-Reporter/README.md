@@ -6,7 +6,7 @@
 
 ## Overview
 
-A wall-parameter report that converts readable unconnected-height values into metres and summarizes their distribution.
+A wall-parameter report that converts readable unconnected-height values into meters and summarizes their distribution.
 
 Individual ITI Revit API course task · Day 02, task 01.
 
@@ -37,7 +37,7 @@ Individual ITI Revit API course task · Day 02, task 01.
 
 ## Validation and Evidence
 
-![Result dialog in Revit: wall heights in metres, top of the report](evidence/screenshots/result.png)
+![Result dialog in Revit: wall heights in meters, top of the report](evidence/screenshots/result.png)
 
 Recorded in Revit 2024 on 17 December 2026, on the Autodesk Snowdon Towers sample model.
 

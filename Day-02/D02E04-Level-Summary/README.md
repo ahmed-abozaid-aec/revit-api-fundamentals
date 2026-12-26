@@ -13,7 +13,7 @@ Individual ITI Revit API course task · Day 02, task 04.
 ## What It Does
 
 - Reports wall counts per level-name group.
-- Calculates average wall curve length in metres.
+- Calculates average wall curve length in meters.
 - Sorts group names alphabetically and identifies unresolved level references.
 
 ## How It Works
